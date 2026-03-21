@@ -85,7 +85,7 @@ Then enable Pages in **Settings → Pages → Source: Deploy from branch → mai
 
 - **Fiverr:** [fiverr.com/s/DBbey9y](https://www.fiverr.com/s/DBbey9y)
 - **LinkedIn:** [linkedin.com/in/youssef-elkabyr](https://www.linkedin.com/in/youssef-elkabyr-9ba58b27a/)
-- **Google Drive Portfolio:** [Full Portfolio](https://drive.google.com/drive/folders/1K85tzCu2ZyUuirYnt3rZDl1aDKFmTHTX?usp=drive_link)
+- **Portfolio:** [Live Portfolio](https://youssive.github.io/)
 - **Email:** elkabyry@gmail.com
 
 ---
